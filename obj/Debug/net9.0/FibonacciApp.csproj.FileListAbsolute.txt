@@ -1,0 +1,14 @@
+C:\Programming\C#\OrtalamaHesaplama\FibonacciApp\bin\Debug\net9.0\FibonacciApp.exe
+C:\Programming\C#\OrtalamaHesaplama\FibonacciApp\bin\Debug\net9.0\FibonacciApp.deps.json
+C:\Programming\C#\OrtalamaHesaplama\FibonacciApp\bin\Debug\net9.0\FibonacciApp.runtimeconfig.json
+C:\Programming\C#\OrtalamaHesaplama\FibonacciApp\bin\Debug\net9.0\FibonacciApp.dll
+C:\Programming\C#\OrtalamaHesaplama\FibonacciApp\bin\Debug\net9.0\FibonacciApp.pdb
+C:\Programming\C#\OrtalamaHesaplama\FibonacciApp\obj\Debug\net9.0\FibonacciApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programming\C#\OrtalamaHesaplama\FibonacciApp\obj\Debug\net9.0\FibonacciApp.AssemblyInfoInputs.cache
+C:\Programming\C#\OrtalamaHesaplama\FibonacciApp\obj\Debug\net9.0\FibonacciApp.AssemblyInfo.cs
+C:\Programming\C#\OrtalamaHesaplama\FibonacciApp\obj\Debug\net9.0\FibonacciApp.csproj.CoreCompileInputs.cache
+C:\Programming\C#\OrtalamaHesaplama\FibonacciApp\obj\Debug\net9.0\FibonacciApp.dll
+C:\Programming\C#\OrtalamaHesaplama\FibonacciApp\obj\Debug\net9.0\refint\FibonacciApp.dll
+C:\Programming\C#\OrtalamaHesaplama\FibonacciApp\obj\Debug\net9.0\FibonacciApp.pdb
+C:\Programming\C#\OrtalamaHesaplama\FibonacciApp\obj\Debug\net9.0\FibonacciApp.genruntimeconfig.cache
+C:\Programming\C#\OrtalamaHesaplama\FibonacciApp\obj\Debug\net9.0\ref\FibonacciApp.dll
